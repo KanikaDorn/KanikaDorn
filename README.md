@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **kanika.dorn22@kit.edu.kh**
 
-- ⚡ Fun fact **I drink coffee like it's water, snack like it's an Olympic event, and sleep... only when the code stops running 😴**
+- ⚡ Fun fact: **I drink coffee like it's water, snack like it's an Olympic event, and sleep...😴**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
