@@ -1,16 +1,23 @@
-## Hi there 👋
+## 👋 Hi there, I’m Kanika Dorn
 
-<!--
-**KanikaDorn/KanikaDorn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I’m a sponsored **Software Engineering student** at **Kirirum Institute of Technology (KIT)**  
+🎮 Passionate about **Web development**, **UX/UI design**, and building experiences that people enjoy.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+**Languages:** JavaScript, TypeScript, HTML, CSS, C#, Python  
+**Frameworks & Tools:** React, AngularJS, TailwindCSS, Figma, Unity, Git/GitHub
+
+---
+
+### 📫 How to reach me:
+- 💌 kanika.dorn29@kit.edu.kh  
+- 🌍 Kampong Speu, Kirirum Mountain  
+- 🔗 [LinkedIn](https://www.linkedin.com/in/kanika-dorn-2a402623a/) • [GitHub](https://github.com/KanikaDorn)
+
+---
+
+### ⚡ Fun Fact
+I drink coffee like water, eat snacks like it's a sport, and occasionally... sleep 😴
+
