@@ -5,11 +5,9 @@
 
 - 🔭 I’m currently working on [Donation Tracker](https://donation-tracker-amber.vercel.app/)
 
-- 👨‍💻 All of my projects are available at [https://kanika-portfolio-tan.vercel.app/https://kanika-portfolio-tan.vercel.app/](https://kanika-portfolio-tan.vercel.app/https://kanika-portfolio-tan.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://kanika-portfolio-tan.vercel.app/https://kanika-portfolio-tan.vercel.app/](https://kanika-portfolio-tan.vercel.app/)
 
 - 📫 How to reach me **kanika.dorn22@kit.edu.kh**
-
-- ⚡ Fun fact: **I drink coffee like it's water, snack like it's an Olympic event, and sleep...😴**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
